@@ -9,6 +9,9 @@
 ```
 terraform-docker/
 ├── main.tf
+├── Images_output
+├── .gitignore
+├── execution_log.txt
 └── README.md (this file)
 ```
 
@@ -249,15 +252,3 @@ terraform providers
 - State file: `terraform.tfstate`
 - Backup state: `terraform.tfstate.backup`
 - Provider plugins: `.terraform/providers/`
-
-## Security Best Practices
-- Never commit `.tfstate` files to version control
-- Use remote state for production environments
-- Use `.gitignore` to exclude sensitive files:
-```
-# .gitignore
-*.tfstate
-*.tfstate.*
-.terraform/
-.terraform.lock.hcl
-```
