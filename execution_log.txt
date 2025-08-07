@@ -1,0 +1,119 @@
+2025-08-07T11:01:13.880+0530 [INFO]  Terraform version: 1.12.2
+2025-08-07T11:01:13.880+0530 [INFO]  Go runtime version: go1.24.2
+2025-08-07T11:01:13.880+0530 [INFO]  CLI args: []string{"terraform", "apply"}
+2025-08-07T11:01:13.881+0530 [INFO]  CLI command args: []string{"apply"}
+2025-08-07T11:01:14.064+0530 [INFO]  backend/local: starting Apply operation
+2025-08-07T11:01:14.066+0530 [INFO]  provider: configuring client automatic mTLS
+2025-08-07T11:01:14.107+0530 [INFO]  provider.terraform-provider-docker_v3.0.2: configuring server automatic mTLS: timestamp="2025-08-07T11:01:14.107+0530"
+2025-08-07T11:01:14.201+0530 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/kreuzwerker/docker/3.0.2/linux_amd64/terraform-provider-docker_v3.0.2 id=165904
+2025-08-07T11:01:14.212+0530 [INFO]  provider: configuring client automatic mTLS
+2025-08-07T11:01:14.261+0530 [INFO]  provider.terraform-provider-docker_v3.0.2: configuring server automatic mTLS: timestamp="2025-08-07T11:01:14.260+0530"
+2025-08-07T11:01:14.394+0530 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/kreuzwerker/docker/3.0.2/linux_amd64/terraform-provider-docker_v3.0.2 id=165914
+2025-08-07T11:01:14.399+0530 [INFO]  backend/local: apply calling Plan
+2025-08-07T11:01:14.401+0530 [INFO]  provider: configuring client automatic mTLS
+2025-08-07T11:01:14.439+0530 [INFO]  provider.terraform-provider-docker_v3.0.2: configuring server automatic mTLS: timestamp="2025-08-07T11:01:14.437+0530"
+2025-08-07T11:01:14.527+0530 [WARN]  ValidateProviderConfig from "provider[\"registry.terraform.io/kreuzwerker/docker\"]" changed the config value, but that value is unused
+2025-08-07T11:01:14.548+0530 [INFO]  provider.terraform-provider-docker_v3.0.2: 2025/08/07 11:01:14 [DEBUG] suppress diff ports: old and new don't have the same length: timestamp="2025-08-07T11:01:14.548+0530"
+2025-08-07T11:01:14.548+0530 [INFO]  provider.terraform-provider-docker_v3.0.2: 2025/08/07 11:01:14 [DEBUG] suppress diff ports: old and new don't have the same length: timestamp="2025-08-07T11:01:14.548+0530"
+2025-08-07T11:01:14.549+0530 [INFO]  provider.terraform-provider-docker_v3.0.2: 2025/08/07 11:01:14 [DEBUG] suppress diff ports: old and new don't have the same length: timestamp="2025-08-07T11:01:14.548+0530"
+2025-08-07T11:01:14.549+0530 [INFO]  provider.terraform-provider-docker_v3.0.2: 2025/08/07 11:01:14 [DEBUG] suppress diff ports: old and new don't have the same length: timestamp="2025-08-07T11:01:14.548+0530"
+2025-08-07T11:01:14.549+0530 [INFO]  provider.terraform-provider-docker_v3.0.2: 2025/08/07 11:01:14 [DEBUG] suppress diff ports: old and new don't have the same length: timestamp="2025-08-07T11:01:14.549+0530"
+2025-08-07T11:01:14.553+0530 [WARN]  Provider "registry.terraform.io/kreuzwerker/docker" produced an invalid plan for docker_container.nginx, but we are tolerating it because it is using the legacy plugin SDK.
+    The following problems may be the cause of any confusing errors from downstream operations:
+      - .must_run: planned value cty.True for a non-computed attribute
+      - .read_only: planned value cty.False for a non-computed attribute
+      - .remove_volumes: planned value cty.True for a non-computed attribute
+      - .start: planned value cty.True for a non-computed attribute
+      - .wait: planned value cty.False for a non-computed attribute
+      - .rm: planned value cty.False for a non-computed attribute
+      - .stdin_open: planned value cty.False for a non-computed attribute
+      - .tty: planned value cty.False for a non-computed attribute
+      - .attach: planned value cty.False for a non-computed attribute
+      - .wait_timeout: planned value cty.NumberIntVal(60) for a non-computed attribute
+      - .logs: planned value cty.False for a non-computed attribute
+      - .container_read_refresh_timeout_milliseconds: planned value cty.NumberIntVal(15000) for a non-computed attribute
+      - .ports[0].protocol: planned value cty.StringVal("tcp") for a non-computed attribute
+      - .ports[0].ip: planned value cty.StringVal("0.0.0.0") for a non-computed attribute
+      - .healthcheck: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+2025-08-07T11:01:14.557+0530 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/kreuzwerker/docker/3.0.2/linux_amd64/terraform-provider-docker_v3.0.2 id=165923
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  [32m+[0m create[0m
+
+Terraform will perform the following actions:
+
+[1m  # docker_container.nginx[0m will be created
+[0m  [32m+[0m[0m resource "docker_container" "nginx" {
+      [32m+[0m[0m attach                                      = false
+      [32m+[0m[0m bridge                                      = (known after apply)
+      [32m+[0m[0m command                                     = (known after apply)
+      [32m+[0m[0m container_logs                              = (known after apply)
+      [32m+[0m[0m container_read_refresh_timeout_milliseconds = 15000
+      [32m+[0m[0m entrypoint                                  = (known after apply)
+      [32m+[0m[0m env                                         = [
+          [32m+[0m[0m "NGINX_HOST=localhost",
+          [32m+[0m[0m "NGINX_PORT=80",
+        ]
+      [32m+[0m[0m exit_code                                   = (known after apply)
+      [32m+[0m[0m hostname                                    = (known after apply)
+      [32m+[0m[0m id                                          = (known after apply)
+      [32m+[0m[0m image                                       = (known after apply)
+      [32m+[0m[0m init                                        = (known after apply)
+      [32m+[0m[0m ipc_mode                                    = (known after apply)
+      [32m+[0m[0m log_driver                                  = (known after apply)
+      [32m+[0m[0m logs                                        = false
+      [32m+[0m[0m must_run                                    = true
+      [32m+[0m[0m name                                        = "tutorial"
+      [32m+[0m[0m network_data                                = (known after apply)
+      [32m+[0m[0m read_only                                   = false
+      [32m+[0m[0m remove_volumes                              = true
+      [32m+[0m[0m restart                                     = "unless-stopped"
+      [32m+[0m[0m rm                                          = false
+      [32m+[0m[0m runtime                                     = (known after apply)
+      [32m+[0m[0m security_opts                               = (known after apply)
+      [32m+[0m[0m shm_size                                    = (known after apply)
+      [32m+[0m[0m start                                       = true
+      [32m+[0m[0m stdin_open                                  = false
+      [32m+[0m[0m stop_signal                                 = (known after apply)
+      [32m+[0m[0m stop_timeout                                = (known after apply)
+      [32m+[0m[0m tty                                         = false
+      [32m+[0m[0m wait                                        = false
+      [32m+[0m[0m wait_timeout                                = 60
+
+      [32m+[0m[0m healthcheck (known after apply)
+
+      [32m+[0m[0m labels {
+          [32m+[0m[0m label = "environment"
+          [32m+[0m[0m value = "development"
+        }
+
+      [32m+[0m[0m ports {
+          [32m+[0m[0m external = 8000
+          [32m+[0m[0m internal = 80
+          [32m+[0m[0m ip       = "0.0.0.0"
+          [32m+[0m[0m protocol = "tcp"
+        }
+    }
+
+[1m  # docker_image.nginx[0m will be created
+[0m  [32m+[0m[0m resource "docker_image" "nginx" {
+      [32m+[0m[0m id           = (known after apply)
+      [32m+[0m[0m image_id     = (known after apply)
+      [32m+[0m[0m keep_locally = false
+      [32m+[0m[0m name         = "nginx:latest"
+      [32m+[0m[0m repo_digest  = (known after apply)
+    }
+
+[1mPlan:[0m 2 to add, 0 to change, 0 to destroy.
+[0m
+Changes to Outputs:
+  [32m+[0m[0m container_id   = (known after apply)
+  [32m+[0m[0m container_name = "tutorial"
+  [32m+[0m[0m external_port  = 8000
+[0m[1m
+Do you want to perform these actions?[0m
+  Terraform will perform the actions described above.
+  Only 'yes' will be accepted to approve.
+
+  [1mEnter a value:[0m [0m
